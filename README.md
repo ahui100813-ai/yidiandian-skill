@@ -19,9 +19,11 @@ dada-portrait 是把人物照片、合照或穿搭参考转成打打角色、阅
 ## 文件
 - SKILL.md 主技能
 - references/interaction.md 家具素材、互动规则和动作示例
+- references/museum-scenes.md 艺术馆场景库、换色、换场景和动态匹配规则
 - references/outfit.md 穿搭保真与分区配色规则
 - assets/ 打打母版角度与坐姿参考
 
 ## 使用
 将 dada-portrait 放到 Codex 的 skills 目录中，并使用 $dada-portrait 调用。
+
 

@@ -1,6 +1,7 @@
 interface:
-  display_name: "我和打打在阅艺术馆 · 2.11"
+  display_name: "我和打打在阅艺术馆 · 2.12"
   short_description: "保留个人穿搭特征，将单人照或合照变成打打公仔、场景图或互动短片"
   default_prompt: "使用 $dada-portrait 保留照片中每位主角的穿搭特征，把主角变成打打，结合阅艺术馆的家具，做一段 5～6 秒的互动短片。"
+
 
 
